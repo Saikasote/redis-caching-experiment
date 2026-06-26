@@ -29,6 +29,7 @@ This project demonstrates:
 | Redis               | In-Memory Cache      |
 | Docker              | Redis Container      |
 | JSONPlaceholder API | External Data Source |
+|Post Man| To test and manage API Calls|
 
 ---
 
