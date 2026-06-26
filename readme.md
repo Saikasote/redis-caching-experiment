@@ -60,7 +60,7 @@ Make sure the following are installed:
 Start a Redis container:
 
 ```bash
-docker run --name redis-cache \
+docker run --name redis/redis-stack-server:latest \
 -p 6379:6379 \
 -d redis
 ```
